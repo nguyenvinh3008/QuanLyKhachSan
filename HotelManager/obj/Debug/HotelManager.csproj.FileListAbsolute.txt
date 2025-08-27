@@ -1,0 +1,263 @@
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.csproj.AssemblyReference.cache
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.csproj.ResolveComReference.cache
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.fAbout.resources
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.fAccess.resources
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.fAddCustomer.resources
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.fAddCustomerInfo.resources
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.fAddRoom.resources
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.fAddService.resources
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.fAddServiceType.resources
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.fAddStaff.resources
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.fAddStaffType.resources
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.fBill.resources
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.fBookRoomDetails.resources
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.fChangeRoom.resources
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.fCustomer.resources
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.fManagement.resources
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.fLogin.resources
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.fBookRoom.resources
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.fParameter.resources
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.fPrintBill.resources
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.fProfile.resources
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.fReceiveRoom.resources
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.fReceiveRoomDetails.resources
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.fReport.resources
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.fRoom.resources
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.fRoomType.resources
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.fService.resources
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.fServiceType.resources
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.fStaff.resources
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.fUpdateCustomerInfo.resources
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.fUseService.resources
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.Properties.Resources.resources
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.csproj.GenerateResource.cache
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.csproj.CoreCompileInputs.cache
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\bin\Debug\HotelManager.exe.config
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\bin\Debug\HotelManager.exe
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\bin\Debug\HotelManager.pdb
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\bin\Debug\Bunifu_UI_v1.52.dll
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\bin\Debug\FlashControlV71.dll
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\bin\Debug\MetroFramework.dll
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.csproj.CopyComplete
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.exe
+C:\Users\Nguyen Khanh TV\source\repos\hotel-management\Source code\C# script\HotelManager\HotelManager\obj\Debug\HotelManager.pdb
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\bin\Debug\HotelManager.exe.config
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\bin\Debug\HotelManager.exe
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\bin\Debug\HotelManager.pdb
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\bin\Debug\FlashControlV71.dll
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.csproj.AssemblyReference.cache
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.csproj.ResolveComReference.cache
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fAbout.resources
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fAccess.resources
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fAddCustomer.resources
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fAddCustomerInfo.resources
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fAddRoom.resources
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fAddService.resources
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fAddServiceType.resources
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fAddStaff.resources
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fAddStaffType.resources
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fBill.resources
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fBookRoomDetails.resources
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fChangeRoom.resources
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fCustomer.resources
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fManagement.resources
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fLogin.resources
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fBookRoom.resources
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fParameter.resources
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fPrintBill.resources
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fProfile.resources
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fReceiveRoom.resources
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fReceiveRoomDetails.resources
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fReport.resources
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fRoom.resources
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fRoomType.resources
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fService.resources
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fServiceType.resources
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fStaff.resources
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fUpdateCustomerInfo.resources
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fUseService.resources
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.Properties.Resources.resources
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.csproj.GenerateResource.cache
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.csproj.CoreCompileInputs.cache
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.csproj.CopyComplete
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.exe
+C:\Users\Nguyen Khanh TV\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.pdb
+C:\Users\nguye\source\repos\HotelManager\HotelManager\bin\Debug\HotelManager.exe.config
+C:\Users\nguye\source\repos\HotelManager\HotelManager\bin\Debug\HotelManager.exe
+C:\Users\nguye\source\repos\HotelManager\HotelManager\bin\Debug\HotelManager.pdb
+C:\Users\nguye\source\repos\HotelManager\HotelManager\bin\Debug\FlashControlV71.dll
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.csproj.AssemblyReference.cache
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.csproj.ResolveComReference.cache
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fAccess.resources
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fAddCustomer.resources
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fAddCustomerInfo.resources
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fAddRoom.resources
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fAddService.resources
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fAddServiceType.resources
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fAddStaff.resources
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fAddStaffType.resources
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fBill.resources
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fBookRoomDetails.resources
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fChangeRoom.resources
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fCustomer.resources
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fManagement.resources
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fLogin.resources
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fBookRoom.resources
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fParameter.resources
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fPrintBill.resources
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fProfile.resources
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fReceiveRoom.resources
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fReceiveRoomDetails.resources
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fReport.resources
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fRoom.resources
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fRoomType.resources
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fService.resources
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fServiceType.resources
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fStaff.resources
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fUpdateCustomerInfo.resources
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.fUseService.resources
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.Properties.Resources.resources
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.csproj.GenerateResource.cache
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.csproj.CoreCompileInputs.cache
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelMan.D309C9BB.Up2Date
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.exe
+C:\Users\nguye\source\repos\HotelManager\HotelManager\obj\Debug\HotelManager.pdb
+C:\Users\nguye\source\repos\HotelManager\HotelManager\bin\Debug\Bunifu.Licensing.dll
+C:\Users\nguye\source\repos\HotelManager\HotelManager\bin\Debug\Bunifu.UI.WinForms.dll
+C:\Users\nguye\source\repos\HotelManager\HotelManager\bin\Debug\Newtonsoft.Json.dll
+C:\Users\nguye\source\repos\HotelManager\HotelManager\bin\Debug\System.CodeDom.dll
+C:\Users\nguye\source\repos\HotelManager\HotelManager\bin\Debug\Bunifu.UI.WinForms.xml
+C:\Users\nguye\source\repos\HotelManager\HotelManager\bin\Debug\Newtonsoft.Json.xml
+C:\Users\nguye\source\repos\HotelManager\HotelManager\bin\Debug\System.CodeDom.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\HotelManager.exe.config
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\HotelManager.exe
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\HotelManager.pdb
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Bunifu.Licensing.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Bunifu.UI.WinForms.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\FlashControlV71.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Newtonsoft.Json.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.CodeDom.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Bunifu.UI.WinForms.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Newtonsoft.Json.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.CodeDom.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.csproj.AssemblyReference.cache
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.exe.config
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.csproj.ResolveComReference.cache
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.fAccess.resources
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.fAddCustomer.resources
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.fAddCustomerInfo.resources
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.fAddRoom.resources
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.fAddService.resources
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.fAddServiceType.resources
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.fAddStaff.resources
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.fAddStaffType.resources
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.fBill.resources
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.fBookRoomDetails.resources
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.fChangeRoom.resources
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.fCustomer.resources
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.fManagement.resources
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.fLogin.resources
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.fBookRoom.resources
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.fParameter.resources
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.fPrintBill.resources
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.fProfile.resources
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.fReceiveRoom.resources
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.fReceiveRoomDetails.resources
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.fReport.resources
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.fRoom.resources
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.fRoomType.resources
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.fService.resources
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.fServiceType.resources
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.fStaff.resources
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.fUpdateCustomerInfo.resources
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.fUseService.resources
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.Properties.Resources.resources
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.csproj.GenerateResource.cache
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.csproj.CoreCompileInputs.cache
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelMan.D309C9BB.Up2Date
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.exe
+C:\Users\nguye\Desktop\HotelManager\HotelManager\obj\Debug\HotelManager.pdb
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Azure.Core.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Azure.Identity.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Microsoft.Bcl.Cryptography.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Microsoft.Data.SqlClient.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Microsoft.Identity.Client.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Microsoft.IdentityModel.Logging.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Microsoft.IdentityModel.Protocols.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Microsoft.IdentityModel.Tokens.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.Buffers.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.ClientModel.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.IO.FileSystem.AccessControl.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.Memory.Data.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.Memory.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.Security.AccessControl.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.Security.Cryptography.Pkcs.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.Security.Cryptography.ProtectedData.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.Text.Json.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.ValueTuple.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Azure.Core.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Azure.Identity.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Microsoft.Bcl.Cryptography.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Microsoft.Data.SqlClient.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Microsoft.Extensions.Caching.Abstractions.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Microsoft.Extensions.Caching.Memory.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Microsoft.Identity.Client.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Microsoft.Identity.Client.Extensions.Msal.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Microsoft.IdentityModel.Abstractions.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Microsoft.IdentityModel.JsonWebTokens.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Microsoft.IdentityModel.Logging.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Microsoft.IdentityModel.Protocols.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Microsoft.IdentityModel.Protocols.OpenIdConnect.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\Microsoft.IdentityModel.Tokens.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.Buffers.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.ClientModel.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.IdentityModel.Tokens.Jwt.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.IO.FileSystem.AccessControl.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.Memory.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.Memory.Data.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.Security.AccessControl.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.Security.Cryptography.Pkcs.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.Text.Json.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\System.ValueTuple.xml
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\nguye\Desktop\HotelManager\HotelManager\bin\Debug\zh-Hant\Microsoft.Data.SqlClient.resources.dll

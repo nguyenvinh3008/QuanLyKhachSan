@@ -1,0 +1,298 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nguye\\Desktop\\HotelManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|C:\\Users\\nguye\\Desktop\\HotelManager\\hotelmanager\\dao\\dataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\dao\\dataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|c:\\users\\nguye\\desktop\\hotelmanager\\hotelmanager\\fbookroomdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\fbookroomdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|C:\\Users\\nguye\\Desktop\\HotelManager\\hotelmanager\\fbookroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\fbookroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|C:\\Users\\nguye\\Desktop\\HotelManager\\hotelmanager\\fbill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\fbill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|C:\\Users\\nguye\\Desktop\\HotelManager\\hotelmanager\\faddstafftype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\faddstafftype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|C:\\Users\\nguye\\Desktop\\HotelManager\\hotelmanager\\faddstaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\faddstaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|C:\\Users\\nguye\\Desktop\\HotelManager\\hotelmanager\\faddservicetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\faddservicetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|C:\\Users\\nguye\\Desktop\\HotelManager\\hotelmanager\\faddservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\faddservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|C:\\Users\\nguye\\Desktop\\HotelManager\\hotelmanager\\faddroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\faddroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|C:\\Users\\nguye\\Desktop\\HotelManager\\hotelmanager\\faddcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\faddcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|C:\\Users\\nguye\\Desktop\\HotelManager\\hotelmanager\\faddcustomerinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\faddcustomerinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|C:\\Users\\nguye\\Desktop\\HotelManager\\hotelmanager\\fprintbill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\fprintbill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|C:\\Users\\nguye\\Desktop\\HotelManager\\hotelmanager\\faccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\faccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|C:\\Users\\nguye\\Desktop\\HotelManager\\hotelmanager\\fcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\fcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|C:\\Users\\nguye\\Desktop\\HotelManager\\hotelmanager\\fcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\fcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|C:\\Users\\nguye\\Desktop\\HotelManager\\hotelmanager\\faddcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\faddcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|C:\\Users\\nguye\\Desktop\\HotelManager\\hotelmanager\\dao\\customerdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\dao\\customerdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|C:\\Users\\nguye\\Desktop\\HotelManager\\hotelmanager\\dto\\bookroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A81E9E23-CDF5-4BBE-B58C-19091DEAA9BE}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\dto\\bookroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DataProvider.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\DAO\\DataProvider.cs",
+              "RelativeDocumentMoniker": "HotelManager\\DAO\\DataProvider.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\DAO\\DataProvider.cs",
+              "RelativeToolTip": "HotelManager\\DAO\\DataProvider.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAABgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T04:49:57.432Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "fBookRoomDetails.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\fBookRoomDetails.cs",
+              "RelativeDocumentMoniker": "HotelManager\\fBookRoomDetails.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\fBookRoomDetails.cs [Design]",
+              "RelativeToolTip": "HotelManager\\fBookRoomDetails.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T18:36:28.722Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "fBookRoom.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\fBookRoom.cs",
+              "RelativeDocumentMoniker": "HotelManager\\fBookRoom.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\fBookRoom.cs [Design]",
+              "RelativeToolTip": "HotelManager\\fBookRoom.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T18:36:27.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "fBill.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\fBill.cs",
+              "RelativeDocumentMoniker": "HotelManager\\fBill.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\fBill.cs [Design]",
+              "RelativeToolTip": "HotelManager\\fBill.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T18:36:26.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "fAddServiceType.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\fAddServiceType.cs",
+              "RelativeDocumentMoniker": "HotelManager\\fAddServiceType.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\fAddServiceType.cs [Design]",
+              "RelativeToolTip": "HotelManager\\fAddServiceType.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T18:35:56.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "fAddStaff.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\fAddStaff.cs",
+              "RelativeDocumentMoniker": "HotelManager\\fAddStaff.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\fAddStaff.cs [Design]",
+              "RelativeToolTip": "HotelManager\\fAddStaff.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T18:35:56.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "fAddStaffType.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\fAddStaffType.cs",
+              "RelativeDocumentMoniker": "HotelManager\\fAddStaffType.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\fAddStaffType.cs [Design]",
+              "RelativeToolTip": "HotelManager\\fAddStaffType.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T18:35:57.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "fAddService.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\fAddService.cs",
+              "RelativeDocumentMoniker": "HotelManager\\fAddService.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\fAddService.cs [Design]",
+              "RelativeToolTip": "HotelManager\\fAddService.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T18:35:55.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "fAddRoom.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\fAddRoom.cs",
+              "RelativeDocumentMoniker": "HotelManager\\fAddRoom.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\fAddRoom.cs [Design]",
+              "RelativeToolTip": "HotelManager\\fAddRoom.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T18:35:51.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "fAddCustomer.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\fAddCustomer.cs",
+              "RelativeDocumentMoniker": "HotelManager\\fAddCustomer.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\fAddCustomer.cs [Design]",
+              "RelativeToolTip": "HotelManager\\fAddCustomer.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T17:39:18.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "fAddCustomerInfo.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\fAddCustomerInfo.cs",
+              "RelativeDocumentMoniker": "HotelManager\\fAddCustomerInfo.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\fAddCustomerInfo.cs [Design]",
+              "RelativeToolTip": "HotelManager\\fAddCustomerInfo.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T18:35:20.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "fPrintBill.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\fPrintBill.cs",
+              "RelativeDocumentMoniker": "HotelManager\\fPrintBill.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\fPrintBill.cs [Design]",
+              "RelativeToolTip": "HotelManager\\fPrintBill.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T18:36:01.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "fAccess.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\fAccess.cs",
+              "RelativeDocumentMoniker": "HotelManager\\fAccess.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\fAccess.cs [Design]",
+              "RelativeToolTip": "HotelManager\\fAccess.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T18:35:53.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "fAddCustomer.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\fAddCustomer.cs",
+              "RelativeDocumentMoniker": "HotelManager\\fAddCustomer.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\fAddCustomer.cs",
+              "RelativeToolTip": "HotelManager\\fAddCustomer.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAUwCsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T17:39:22.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "fCustomer.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\fCustomer.cs",
+              "RelativeDocumentMoniker": "HotelManager\\fCustomer.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\fCustomer.cs [Design]",
+              "RelativeToolTip": "HotelManager\\fCustomer.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-03T02:01:33.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "fCustomer.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\fCustomer.cs",
+              "RelativeDocumentMoniker": "HotelManager\\fCustomer.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\fCustomer.cs",
+              "RelativeToolTip": "HotelManager\\fCustomer.cs",
+              "ViewState": "AgIAADEBAAAAAAAAAAAYwGwBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-03T03:43:02.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CustomerDAO.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\DAO\\CustomerDAO.cs",
+              "RelativeDocumentMoniker": "HotelManager\\DAO\\CustomerDAO.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\DAO\\CustomerDAO.cs",
+              "RelativeToolTip": "HotelManager\\DAO\\CustomerDAO.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAwwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T17:16:15.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BookRoom.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\DTO\\BookRoom.cs",
+              "RelativeDocumentMoniker": "HotelManager\\DTO\\BookRoom.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\HotelManager\\HotelManager\\DTO\\BookRoom.cs",
+              "RelativeToolTip": "HotelManager\\DTO\\BookRoom.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCoAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T07:59:07.575Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
